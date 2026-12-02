@@ -48,8 +48,10 @@ a:visited{
     color:rgb(255, 255, 255);
 
 }
-
-@media (max-width: 480px) {
+#message{
+    padding-top: 5px; 
+}
+@media (max-width: 480px){
 
   .container {
     width: min(100% - 1.25rem, 1100px);
@@ -82,7 +84,5 @@ a:visited{
         font-size: 22px;
     }
 
-
-#message{
-    padding-top: 5px; 
 }
+
